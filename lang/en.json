@@ -1,0 +1,91 @@
+{
+  "DSRESOURCES": {
+    "WindowTitle": "Resource Tracker",
+    "NoCharacter": "No character assigned. Please select a character in Player Configuration.",
+    "NoCharacterGM": "No player characters found. Players need to assign characters in Player Configuration.",
+    "NoClassData": "No resource rules found for this class yet.",
+    "Tabs": {
+      "Surge": "Surge",
+      "HeroToken": "Hero Tokens"
+    },
+    "Section": {
+      "Gain": "Gain",
+      "Spend": "Spend",
+      "Passives": "Passive Effects"
+    },
+    "Table": {
+      "Threshold": "Threshold",
+      "Effect": "Effect"
+    },
+    "Action": {
+      "Reset": "Reset"
+    },
+    "Tooltip": {
+      "Increase": "Increase by 1",
+      "Decrease": "Decrease by 1",
+      "Undo": "Undo"
+    },
+    "Chat": {
+      "Gained": "gained",
+      "Spent": "spent",
+      "Reset": "reset",
+      "ResourceReset": "Resource reset.",
+      "SurgeReset": "Surges reset."
+    },
+    "Surge": {
+      "About": "About Surges",
+      "Description": "Surges are a shared party resource. Heroes gain surges through various abilities and events. Spending surges can enhance abilities, add extra damage, or trigger special effects.",
+      "DamageDesc": "Extra Damage, deal damage equal to your highest characteristic per surge spent.",
+      "DamageMethod": "Extra Damage ({count} surge(s), {damage} damage)",
+      "PotencyDesc": "Increase Potency, spend 2 surges to increase the potency of a power by 1 for one target.",
+      "PotencyMethod": "Increased potency by 1 for one target (2 surges)"
+    },
+    "SidebarButton": "Resource Tracker",
+    "Settings": {
+      "CombatTracking": "Combat Tracking",
+      "CombatTrackingHint": "When enabled, once-per-turn and once-per-round abilities are disabled after use and reset when a new combat round begins.",
+      "SharedTracking": "Shared Combat Tracking",
+      "SharedTrackingHint": "When enabled, the used/unused state of combat-tracked abilities is shared between the GM and the player (requires Combat Tracking to be enabled).",
+      "DiceAnimation": "Dice Animation",
+      "DiceAnimationHint": "When enabled, heroic resource dice rolls trigger a 3D dice animation (requires the Dice So Nice module)."
+    },
+    "HeroToken": {
+      "SurgeDesc": "Spend 1 hero token to gain 2 surges, increasing the damage or potency of an ability.",
+      "SaveDesc": "Spend 1 hero token when you fail a saving throw to succeed on the save instead.",
+      "RerollDesc": "Spend 1 hero token to reroll a test. You must use the new roll.",
+      "RecoveryDesc": "Spend 2 hero tokens (no action required) to regain Stamina equal to your recovery value ({recoveryValue}).",
+      "LimitNote": "You can use only one hero token benefit per turn or per test. Unused hero tokens disappear at the end of a session."
+    },
+    "HeroicResource": "Heroic Resource",
+    "SpendX": "Spend {name}",
+    "SpendXAmount": "Amount to spend",
+    "SpendXMax": "(max {max})",
+    "Conduit": {
+      "Pray": "Pray",
+      "PrayMethod": "Prayed before rolling for piety"
+    },
+    "Mantle": {
+      "Active": "Active",
+      "Inactive": "Inactive"
+    },
+    "Fury": {
+      "GrowthSurge": "Growing Ferocity, surge gained"
+    },
+    "Talent": {
+      "StrainBtn": "Strain Damage",
+      "StrainDamage": "Strain Damage",
+      "StrainDamageDesc": "Takes {damage} from negative clarity (1 per negative point).",
+      "NotStrained": "Not currently strained (clarity is not negative).",
+      "MindRecoveryBtn": "-1 Recovery, +3 Clarity",
+      "MindRecovery": "Mind Recovery",
+      "MindRecoveryDesc": "Spent 1 Recovery to gain 3 clarity instead of Stamina. ({recoveries} recoveries remaining)",
+      "NoRecoveries": "No recoveries remaining."
+    },
+    "GrowthSurge": "surge gained",
+    "Notify": {
+      "NoResource": "No resource to spend.",
+      "NotEnough": "Not enough resource.",
+      "NoSurges": "No surges to spend."
+    }
+  }
+}
