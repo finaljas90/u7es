@@ -3,6 +3,7 @@
   "title": "Draw Steel - Resources UI",
   "description": "Track and manage Heroic Resources, Surges, and Hero Tokens for Draw Steel heroes.",
   "manifest": "https://github.com/finaljas90/u7es/releases/download/test/module.10.json",
+  "download": "https://github.com/finaljas90/u7es/releases/download/test/u7es-main.zip",
   "version": "1.2.0",
   "compatibility": {
     "minimum": "13",
